@@ -1,17 +1,17 @@
 class Uv < Formula
   desc "Extremely fast Python package installer and resolver, written in Rust"
   homepage "https://docs.astral.sh/uv/"
-  url "https://github.com/astral-sh/uv/archive/refs/tags/0.13.15.tar.gz"
-  sha256 "e1ea147eebb12721387d42b5c12f6179b9369c23bf7975ccd7dc53273abd7b61"
+  url "https://github.com/astral-sh/uv/archive/refs/tags/0.13.16.tar.gz"
+  sha256 "770640858dd13799d06beba1abf4c6c49b1c573038330fd9b062498de4821686"
   license any_of: ["Apache-2.0", "MIT"]
   compatibility_version 1
   head "https://github.com/astral-sh/uv.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/SharkyRawr/homebrew-uv/releases/download/bottles-0.13.15"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7e3419a89abdbc43f981c33b4275f4ba24c7039eb9db9b8656673e98cb547ed5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "51e48499056551ff3640af55aa912855be526254e92bc31de1a9119da824714a"
-    sha256 cellar: :any,                 x86_64_linux:      "54551809272e0eeb7e407f46be4ae1fd8b87d2f0fea8547a06733c068c8ddb05"
+    root_url "https://github.com/SharkyRawr/homebrew-uv/releases/download/bottles-0.13.16"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b39005cbbb9d8127508a76d31b4c82bdf059a6f1a05cf3373ec15f1ad58d782f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9757615ad37d34c5cdb530e098dc51dc3f8d0062d2624a427819c60c9a729391"
+    sha256 cellar: :any,                 x86_64_linux:      "351e5ed12aaa72de79c334aca875841d15ab8e789adf11b0e990bff659a194b5"
   end
 
   depends_on "pkgconf" => :build
